@@ -1,0 +1,23 @@
+[project]
+name = "task-7-calculator"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "AKAbethename",email = "crazybobov5@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+]
+
+[tool.poetry]
+packages = [{ include = "calculator_task" }]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "pytest (>=9.2.0,<10.0.0)"
+]
